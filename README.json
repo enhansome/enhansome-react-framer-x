@@ -98,7 +98,7 @@
                 "open_issues": 0,
                 "owner": "typescript-cheatsheets",
                 "repo": "react",
-                "stars": 47086,
+                "stars": 47089,
                 "topics": [
                   "cheatsheet",
                   "guide",
@@ -124,7 +124,7 @@
                 "open_issues": 194,
                 "owner": "microsoft",
                 "repo": "TypeScript-React-Starter",
-                "stars": 11010,
+                "stars": 11013,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:03:06.324Z"
@@ -330,7 +330,7 @@
                     "open_issues": 95,
                     "owner": "viatsko",
                     "repo": "awesome-vscode",
-                    "stars": 29280,
+                    "stars": 29281,
                     "topics": [
                       "awesome",
                       "awesome-list",
@@ -414,7 +414,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T03:54:09.925Z",
+    "last_updated": "2026-11-30T04:28:00.891Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of awesome links to learn React, ES6 & Framer X",
