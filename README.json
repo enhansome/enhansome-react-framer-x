@@ -98,7 +98,7 @@
                 "open_issues": 0,
                 "owner": "typescript-cheatsheets",
                 "repo": "react",
-                "stars": 47089,
+                "stars": 47090,
                 "topics": [
                   "cheatsheet",
                   "guide",
@@ -158,7 +158,7 @@
                 "open_issues": 5,
                 "owner": "styled-components",
                 "repo": "styled-components",
-                "stars": 41038,
+                "stars": 41036,
                 "topics": [
                   "css",
                   "css-in-js",
@@ -214,7 +214,7 @@
                 "open_issues": 84,
                 "owner": "ritz078",
                 "repo": "transform",
-                "stars": 9260,
+                "stars": 9261,
                 "topics": [
                   "css",
                   "flow",
@@ -330,7 +330,7 @@
                     "open_issues": 95,
                     "owner": "viatsko",
                     "repo": "awesome-vscode",
-                    "stars": 29281,
+                    "stars": 29284,
                     "topics": [
                       "awesome",
                       "awesome-list",
@@ -414,7 +414,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T04:28:00.891Z",
+    "last_updated": "2026-12-01T12:06:51.373Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of awesome links to learn React, ES6 & Framer X",
