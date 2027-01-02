@@ -95,10 +95,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-09-09T17:26:52Z",
-                "open_issues": 0,
+                "open_issues": 1,
                 "owner": "typescript-cheatsheets",
                 "repo": "react",
-                "stars": 47088,
+                "stars": 47074,
                 "topics": [
                   "cheatsheet",
                   "guide",
@@ -124,7 +124,7 @@
                 "open_issues": 194,
                 "owner": "microsoft",
                 "repo": "TypeScript-React-Starter",
-                "stars": 11012,
+                "stars": 11011,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:03:06.324Z"
@@ -154,11 +154,11 @@
                 "id": 65794292,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-26T06:24:16Z",
-                "open_issues": 5,
+                "last_commit": "2026-12-31T04:54:10Z",
+                "open_issues": 8,
                 "owner": "styled-components",
                 "repo": "styled-components",
-                "stars": 41043,
+                "stars": 40995,
                 "topics": [
                   "css",
                   "css-in-js",
@@ -186,7 +186,7 @@
                 "open_issues": 8,
                 "owner": "shiftsave",
                 "repo": "framerx-build-system",
-                "stars": 155,
+                "stars": 154,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:03:06.324Z"
@@ -211,7 +211,7 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-09-28T20:46:03Z",
-                "open_issues": 84,
+                "open_issues": 86,
                 "owner": "ritz078",
                 "repo": "transform",
                 "stars": 9260,
@@ -246,7 +246,7 @@
                 "open_issues": 92,
                 "owner": "meetalva",
                 "repo": "alva",
-                "stars": 3686,
+                "stars": 3683,
                 "topics": [
                   "components",
                   "design",
@@ -272,7 +272,7 @@
                 "open_issues": 78,
                 "owner": "joshwcomeau",
                 "repo": "guppy",
-                "stars": 3237,
+                "stars": 3233,
                 "topics": [
                   "gui",
                   "react",
@@ -326,11 +326,11 @@
                     "id": 51270739,
                     "language": "JavaScript",
                     "license": "CC0-1.0",
-                    "last_commit": "2026-06-21T09:36:55Z",
-                    "open_issues": 99,
+                    "last_commit": "2027-01-01T10:17:18Z",
+                    "open_issues": 3,
                     "owner": "viatsko",
                     "repo": "awesome-vscode",
-                    "stars": 29288,
+                    "stars": 29330,
                     "topics": [
                       "awesome",
                       "awesome-list",
@@ -378,7 +378,7 @@
                 "open_issues": 8,
                 "owner": "shiftsave",
                 "repo": "framerx-build-system",
-                "stars": 155,
+                "stars": 154,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:03:06.324Z"
@@ -414,7 +414,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T18:26:25.486Z",
+    "last_updated": "2027-01-02T03:41:23.570Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of awesome links to learn React, ES6 & Framer X",
@@ -426,7 +426,7 @@
       "open_issues": 2,
       "owner": "davo",
       "repo": "awesome-react-framer-x",
-      "stars": 913,
+      "stars": 912,
       "topics": [
         "awesome-list",
         "design",
